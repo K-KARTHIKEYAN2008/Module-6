@@ -38,3 +38,4 @@ rect = Rectangle()
 ![Output](Encapsulation.png)
 
 ## Result
+Thus the program is successfully executed.
