@@ -44,3 +44,4 @@ print(ob1 < ob2)
 ![Output](Operator%20Overloading%20%28Less%20Than%29.png)
 
 ## Result
+Thus the program is successfully executed.
