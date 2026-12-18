@@ -58,3 +58,4 @@ print("Area of a circle:", cir.calculate_area())
 ![Output](Abstraction.png)
 
 ## Result
+Thus the program is successfully executed.
